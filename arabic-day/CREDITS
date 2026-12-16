@@ -1,0 +1,33 @@
+حياة الحرف · International Arabic Language Day film · third-party assets and sources
+
+## Pictures
+- All drawn in code (Canvas 2D: lib.js, film.js): the vellum, the ink drops and the letter, the gold leaf, pigments,
+  the arches, the figures, the tablet, the candle, the eight-fold star, the border and the title cartouche.
+  No photographs, footage, 3D models, downloaded images or AI-generated images.
+- lib.js (drawing kit: gold leaf, pigments, ink and white-lead helpers) and the light/border/subtitle-scroll techniques
+  are adapted from the Lemo-Opuscar style library's Gilded Illumination engine, MIT License,
+  https://github.com/lemomo-ai/lemo-opuscar
+- The letter ض is the glyph ص of Amiri Bold, revealed as flowing ink, with its dot laid separately in gold leaf.
+
+## Voice
+- Microsoft Azure neural voice ar-SA-HamedNeural, rate −8%, generated through edge-tts (LGPL-3.0,
+  https://github.com/rany2/edge-tts) via the library's core/tts/tts_zh.py. Microsoft's online speech service:
+  check Microsoft's terms yourself before using the voice commercially.
+- Script: lines.json (the narration text supplied by the user, word for word).
+- Not checked by speech-to-text: the Whisper model could not be downloaded in the session that built the film.
+
+## Music samples (CC0; credit not required, given with thanks)
+- VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  Instruments: violin, harp, recorder, frame drum, tubular bells, glockenspiel, hand chimes
+  (core/audio/sampler.py; the exact list of each build is written to out/instruments.txt). Composed for this film in audio.py.
+- The plucked oud-like string is physical modelling (core/audio/pluck.py, Karplus-Strong), no samples.
+- Foley (ink drips, running ink, brush and gilding, stylus taps, paper scrolls, the candle, a courtyard bird, the spark)
+  is procedural (core/audio/sfx.py and audio.py).
+
+## Fonts (SIL Open Font License 1.1; licence text in fonts/OFL.txt)
+- Amiri Regular and Bold: Khaled Hosny, https://github.com/google/fonts/tree/main/ofl/amiri
+
+## Facts
+- The film states one date: the International Day of the Arabic Language, 18 December (UNESCO).
+- The eight-fold star follows the general construction of Islamic geometric ornament; it copies no specific panel,
+  page or manuscript. No sacred text appears on screen.

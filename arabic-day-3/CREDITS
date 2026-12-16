@@ -1,0 +1,14 @@
+العربية لغتي: International Arabic Language Day (18 December)
+تنفيذ الطالبة: ماسة أحمد بدرالدين
+تحت إشراف المعلمتين: أ/ خلود الشايب · أ/ عامرة الحربي
+وإشراف مديرة المدرسة: رفعة الزهراني
+الطفولة المبكرة بابتدائية 155
+
+Photographs: none. At the family's request every photo of Massa was removed from the film and deleted.
+Letter style: after the Baghdadi Qaida (red letters in maroon/purple double-bordered cells; spelling ثَـ بَـ تَ ← ثَبَتَ).
+Verses on screen: Yusuf 12:2, Al-Muzzammil 73:4, Ibrahim 14:24 (imla'i spelling with tashkeel). Please have them checked.
+Voice: Microsoft neural voice ar-SA-HamedNeural via edge-tts (synthetic). Spoken text: lines.json.
+Font: Amiri by Khaled Hosny, SIL Open Font License 1.1 (fonts/OFL.txt).
+Music and sound: generated in code with the Lemo-Opuscar library; sampled instruments in out/instruments.txt
+(VSCO 2 Community Edition, CC0; Versilian Community Sample Library, CC0). lib.js: Lemo-Opuscar (MIT).
+Build: sh build.sh (needs ffmpeg 7+; FFMPEG_DIR=<folder> to use another build).

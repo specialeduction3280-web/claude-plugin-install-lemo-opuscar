@@ -1,0 +1,13 @@
+لغتي هويتي: International Arabic Language Day (18 December)
+إعداد أ/ أحمد بدرالدين (أخصائي النطق والتخاطب)
+
+Photographs: the class photos supplied by the teacher (src/photos). They show minors: keep this folder and the film
+private to the school and the families who agreed to the photos; do not publish without that consent.
+Letter style: after the Baghdadi Qaida page supplied (red letters in maroon/purple double-bordered cells).
+Verses on screen: Yusuf 12:2, Ash-Shu'ara 26:195, Al-Alaq 96:1 (imla'i spelling with full tashkeel). Please have them checked before sharing.
+Voice: Microsoft Azure neural voice ar-SA-HamedNeural via edge-tts (synthetic voice). The spoken text is in lines.json.
+Font: Amiri by Khaled Hosny, SIL Open Font License 1.1 (fonts/OFL.txt).
+Music and sound: generated in code with the Lemo-Opuscar library; sampled instruments listed in out/instruments.txt
+(VSCO 2 Community Edition, CC0; Versilian Community Sample Library, CC0).
+lib.js: from the Lemo-Opuscar Gilded Illumination style (MIT).
+Build: sh build.sh (needs ffmpeg 7+; FFMPEG_DIR=<folder> to use another build).

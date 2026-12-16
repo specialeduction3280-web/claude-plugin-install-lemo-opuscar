@@ -1,0 +1,12 @@
+# build output (rebuilt by each film's build.sh)
+out/
+*.mp4
+poster.jpg
+events.json
+__pycache__/
+.env
+*.env
+
+# photos of minors (the students of film 2): kept on the local machine only, never pushed to this public repository
+arabic-day-2/src/
+arabic-day-2/crops/
